@@ -1,0 +1,19 @@
+# Vivado / simulation outputs
+vivado/npu_proj/
+tb/sim/
+tb/sim_im2col/
+tb/sim_v43/
+*.jou
+*.log
+*.backup.jou
+*.backup.log
+*.dcp
+*.bit
+*.rpx
+.Xil/
+
+# Python / board artifacts
+__pycache__/
+*.pyc
+tools/out/mnist_data/
+tools/cnn/out_wide/model.pt
